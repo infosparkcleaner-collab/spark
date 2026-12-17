@@ -7,7 +7,7 @@ package install.
 Run `node serve.js` and open http://localhost:5173. Use the server rather than
 opening the HTML directly: the 3D stage uses ES modules and the video needs
 byte-range support. 
- 
+  
 ## Pages
 
 Pages are served without the .html extension (`/about`, `/contact`, `/brake-cleaner-guide`) by
