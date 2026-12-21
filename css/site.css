@@ -254,7 +254,7 @@ button{cursor:pointer}button,a,summary{touch-action:manipulation}table{border-co
 
    hero settles once; after that all motion answers something the
 
-   visitor did — turning the can, switching a view, opening a panel.
+   visitor did - turning the can, switching a view, opening a panel.
 
    Scoped to .js so the content is never hidden without scripting,
 
@@ -310,7 +310,7 @@ button{cursor:pointer}button,a,summary{touch-action:manipulation}table{border-co
 
    than the whole viewport, so the can sat half off-screen. Bind it to the
 
-   viewport instead — this catches landscape at any width. */
+   viewport instead - this catches landscape at any width. */
 
 @media (max-height:520px){
 
